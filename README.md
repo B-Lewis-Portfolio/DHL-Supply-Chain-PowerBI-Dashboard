@@ -1,9 +1,9 @@
+# Hi
 This project is made to be presented, but can also tell the story by itself. *Fortunately*, I'm a better narrator - feel free to contact me via LinkedIn so I can showcase it via Zoom. https://www.linkedin.com/in/brandonlewis21/
 
 # DHL Global Supply Chain: SLA Performance & Delivery Delay Analysis (2015–2017)
-
-![Executive Summary Dashboard](01-executive-summary.png)
-![Operational Deep Dive Dashboard](02-operational-deep-dive.png)
+<img width="1092" height="613" alt="Executive Summary Page 1" src="https://github.com/user-attachments/assets/0a3752b1-00e9-4d6e-b461-8f71d7f561f4" />
+<img width="1099" height="614" alt="Root Cause Analysis Operational Deep Dive Page 2" src="https://github.com/user-attachments/assets/e9931fc7-7fbb-445c-9617-27f36094cd31" />
 
 ## Why I Built This
 As a business and claims analyst - I spend a lot of time digging into details, finding where processes break down, and figuring out what actually causes these issue. In this project I'm tasked with that same goal, but from the shoes of a DHL Global Logistics Manager. My question starts with this: *Why are deliveries arriving late, and where should the team focus first?*
