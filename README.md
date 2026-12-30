@@ -1,5 +1,5 @@
 # Hi
-This project is made to be presented, but can also tell the story by itself. *Fortunately*, I'm a better narrator - feel free to contact me via LinkedIn so I can showcase it over Zoom. https://www.linkedin.com/in/brandonlewis21/
+This project is made to be presented due to the amount of detail, but can also tell the story by itself. *Fortunately*, I'm a better narrator - feel free to contact me via LinkedIn so I can showcase it over Zoom. https://www.linkedin.com/in/brandonlewis21/
 
 # DHL Global Supply Chain: SLA Performance & Delivery Delay Analysis (2015–2017)
 <img width="1092" height="613" alt="Executive Summary Page 1" src="https://github.com/user-attachments/assets/0a3752b1-00e9-4d6e-b461-8f71d7f561f4" />
