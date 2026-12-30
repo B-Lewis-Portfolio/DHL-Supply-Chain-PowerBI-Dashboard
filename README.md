@@ -6,7 +6,7 @@ This project is made to be presented due to the amount of detail, but can also t
 <img width="1099" height="614" alt="Root Cause Analysis Operational Deep Dive Page 2" src="https://github.com/user-attachments/assets/e9931fc7-7fbb-445c-9617-27f36094cd31" />
 
 ## Why I Built This
-As a business and claims analyst - I spend a lot of time digging into details, finding where processes break down, and figuring out what actually causes these issue. In this project I'm tasked with that same goal, but from the shoes of a DHL Global Logistics Manager. My question starts with this: *Why are deliveries arriving late, and where should the team focus first?*
+As a business and claims analyst - I spend a lot of time digging into details, finding where processes break down, and figuring out what actually causes these issues. In this project I'm tasked with that same goal, but from the shoes of a DHL Global Logistics Manager. My question starts with this: *Why are deliveries arriving late, and where should the team focus first?*
 
 ## Executive Summary
 At a glance, the numbers tell a clear story about risk versus revenue:
