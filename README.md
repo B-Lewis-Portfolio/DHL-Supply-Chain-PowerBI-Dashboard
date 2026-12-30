@@ -1,5 +1,5 @@
 # DHL-Supply-Chain-PowerBI-Dashboard
-DHL Supply Chain/Business Analyst Project showcasing findings and suggestions
+This project is made to be presented, but can also tell the story by itself. *Fortunately*, I'm a better narrator - feel free to contact me via LinkedIn so I can showcase it via Zoom. https://www.linkedin.com/in/brandonlewis21/
 
 # DHL Global Supply Chain: SLA Performance & Delivery Delay Analysis (2015–2017)
 
@@ -7,7 +7,7 @@ DHL Supply Chain/Business Analyst Project showcasing findings and suggestions
 ![Operational Deep Dive Dashboard](02-operational-deep-dive.png)
 
 ## Why I Built This
-As a business and claims analyst, I spend a lot of time digging into details, finding where processes break down, and figuring out what actually causes these issue. In this project I'm tasked with that same goal but from a logistics standpoint. My question starts with this: *Why are deliveries arriving late, and where should the team focus first?*
+As a business and claims analyst - I spend a lot of time digging into details, finding where processes break down, and figuring out what actually causes these issue. In this project I'm tasked with that same goal, but from the shoes of a DHL Global Logistics Manager. My question starts with this: *Why are deliveries arriving late, and where should the team focus first?*
 
 ## Executive Summary
 At a glance, the numbers tell a clear story about risk versus revenue:
